@@ -1,7 +1,7 @@
 ## Disclaimer
 
 > [!IMPORTANT]
-> Portfolio sample: These are fictional technical-writing samples created for hypothetical products. They are intended to demonstrate documentation structure, formatting, and clarity only. It is not intended for real-world repair, maintenance, or safety use.
+> Portfolio sample: These are fictional technical-writing samples created for hypothetical products. They are intended to demonstrate documentation structure, formatting, and clarity only. They are not intended for real-world repair, maintenance, or safety use.
 
 ## About
 
